@@ -11,3 +11,9 @@ Here you can find the code that I worked on during a internship at IMT Atlantiqu
 
 * ### The model
     The neural network is implemented in models/preact_resnet.py and the scheme below describes how it is made.
+
+* ### The data images
+    * CIFAR10 and CIFAR100:
+The images are transformed in a tensor and then are normalize. Each channel (RGB) pass through a normalization different (mean and standard deviation).
+
+    * SVHN:
