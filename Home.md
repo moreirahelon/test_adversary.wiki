@@ -3,6 +3,7 @@
 Here you can find the code that I worked on during a internship at IMT Atlantique in France (07/2018 - 09/2018). All credits for Mr. Carlos Eduardo Rosar Kos Lassance who implemented the idea and oriented me to improve it.
 
 * ### Adversarial examples (Overview to understand)
+
     Although some neural networks are really well performed in recognition of images, it's possible subtly modify the data (in a way that even humans can't notice) for make the nn misclassifies all the images.
 
     The way used here to generate the examples adversaries:
