@@ -6,7 +6,6 @@ Here you can find the code that I worked on during a internship at IMT Atlantiqu
     Although some neural networks are really well performed in recognition of images, it's possible subtly modify the data (in a way that even humans can't notice) for make the nn misclassifies all the images.
 
     The way used here to generate the examples adversaries:
-
         Applying a noise in a distribution gaussienne in the direction of the gradient for each pixel in image..
         It was choose to apply the noise in half of the training data
 
